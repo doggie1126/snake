@@ -1,0 +1,1 @@
+WASD for moving the snake, lose if it touches itself or the boundary.
